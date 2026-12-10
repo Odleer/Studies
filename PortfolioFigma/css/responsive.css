@@ -1,0 +1,45 @@
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-sm);
+  }
+
+  .hero-image {
+    width: 280px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .buttons-base {
+    width: 100%;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service,
+  .skill {
+    flex-direction: column; 
+  }
+
+  form {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  
+  .skill {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 24px 16px;
+  }
+}
