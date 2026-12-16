@@ -20,7 +20,7 @@ section {
 }
 
 section h2 {
-  font-size: var(--font-size-lg);
+  font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
   text-align: center;
   margin-bottom: var(--spacing-xl);
@@ -42,7 +42,7 @@ section h2 {
 }
 
 .logo {
-  font-size: var(--font-size-md);
+  font-size: var(--font-size-lg);
   font-weight: var(--font-weight-bold);
 }
 
@@ -71,7 +71,7 @@ section h2 {
 }
 
 .hero-content h1 {
-  font-size: var(--font-size-lg);
+  font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
   line-height: var(--font-height-md);
   margin-bottom: var(--spacing-sm);
@@ -147,7 +147,7 @@ button.buttons-base {
 }
 
 .resume-modal::backdrop {
-  background: #171717CC;
+  background: var(--color-background-blur);
   backdrop-filter: blur(5px);
 }
 
@@ -165,7 +165,7 @@ button.buttons-base {
   background: none;
   border: none;
   color: var(--color-text-grey-light);
-  font-size: var(--font-size-sm2);
+  font-size: var(--font-size-md);
   line-height: 1;
   cursor: pointer;
 }
@@ -216,7 +216,7 @@ button.buttons-base {
 }
 
 .service-text {
-  font-size: var(--font-size-sm2);
+  font-size: var(--font-size-md);
   font-weight: var(--font-weight-semi-bold);
   color: var(--color-text-grey);
   line-height: var(--font-height-sm);
@@ -243,7 +243,6 @@ button.buttons-base {
   color: var(--color-text-green);
 }
 
-
 /* Навыки */
 .skills {
   display: flex;
@@ -269,7 +268,7 @@ button.buttons-base {
 }
 
 .skill-proc {
-  font-size: var(--font-size-xl);
+  font-size: var(--font-size-2xl);
   font-weight: var(--font-weight-bold);
   color: var(--color-text-grey);
   line-height: var(--font-height-sm);

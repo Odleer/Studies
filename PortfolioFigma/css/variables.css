@@ -11,15 +11,16 @@
 
   --color-background: #171717;
   --color-background-light: #212121;
+  --color-background-blur: #171717CC;
 
   --font-main: 'Onest', sans-serif;
  
-  --font-size-xs: 14px;
-  --font-size-sm: 18px;
-  --font-size-sm2: 24px;
-  --font-size-md: 36px;
-  --font-size-lg: 48px;
-  --font-size-xl: 72px;
+  --font-size-xs: 0.875rem;  /* 14px */
+  --font-size-sm: 1.125rem;  /* 18px */
+  --font-size-md: 1.5rem;    /* 24px */
+  --font-size-lg: 2.25rem;   /* 36px */
+  --font-size-xl: 3rem;      /* 48px */
+  --font-size-2xl: 4.5rem;   /* 72px */
 
   --font-weight-regular: 100;
   --font-weight-medium: 400;
