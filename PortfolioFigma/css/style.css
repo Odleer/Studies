@@ -4,6 +4,25 @@
   padding: 0;
 }
 
+html{
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-white);
+  font-family: var(--font-main);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--font-height-lg);
+}
+
+::selection {
+  background-color: var(--color-text-main);
+  color: var(--color-text-white);
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -53,7 +72,7 @@ section h2 {
 }
 
 .nav-list a:hover {
-  color: var(--color-text-green);
+  color: var(--color-text-main);
 }
 
 /* Хиро */
@@ -90,7 +109,7 @@ section h2 {
 
 .buttons-base {
   display: inline-block;
-  padding: var(--padding-hero-buttons);
+  padding: 16px 32px;
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-medium);
   text-align: center;
@@ -100,12 +119,12 @@ section h2 {
 }
 
 .button-primary {
-  background-color: var(--color-text-green);
+  background-color: var(--color-text-main);
   color: var(--color-text-white);
 }
 
 .button-primary:hover {
-  background-color: var(--color-text-green-light);
+  background-color: var(--color-text-main-light);
 }
 
 .button-outline {
@@ -131,7 +150,7 @@ button.buttons-base {
   flex-shrink: 0;
   object-fit: cover;
   border-radius: 50%;
-  border: var(--hero-img-border);
+  border: 24px solid var(--color-background-light);
 }
 
 /* Резюме */
@@ -200,7 +219,7 @@ button.buttons-base {
   height: 64px;
   margin-bottom: var(--spacing-xs);
   border-radius: 100%;
-  background: radial-gradient(circle, var(--color-text-green) 6px, var(--color-background-light) 6px);
+  background: radial-gradient(circle, var(--color-text-main) 6px, var(--color-background-light) 6px);
 }
 
 /* Сервис */
@@ -229,18 +248,18 @@ button.buttons-base {
   gap: 16px;
   flex: 1;
   background: var(--color-background-light);
-  padding: var(--padding-services-card);
+  padding: 32px 32px;
   border-bottom: var(--border-md) transparent;
   transition: var(--transition);
 }
 
 .service article:hover {
-  border-bottom-color: var(--color-text-green);
+  border-bottom-color: var(--color-text-main);
 }
 
 .service .service-icon {
   font-size: 50px;
-  color: var(--color-text-green);
+  color: var(--color-text-main);
 }
 
 /* Навыки */
@@ -254,7 +273,7 @@ button.buttons-base {
   grid-template-columns: repeat(4, 1fr);
   gap: var(--spacing-lg);
   background: var(--color-background-light);
-  padding: var(--padding-skills);
+  padding: 64px 24px;
   text-align: center;
   width: 100%;
 }
@@ -277,7 +296,7 @@ button.buttons-base {
 .skill-text {
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-bold);
-  color: var(--color-text-green);
+  color: var(--color-text-main);
 }
 
 /* Связь */
@@ -297,7 +316,7 @@ textarea {
   border-bottom: var(--border-sm) var(--color-text-grey);
   color: var(--color-text-white);
   font-size: var(--font-size-xs);
-  padding: var(--padding-form-input);
+  padding: 12px 8px;
   outline: none;
   transition: var(--transition);
   font-family: inherit;
@@ -310,13 +329,13 @@ textarea::placeholder {
 
 input:focus,
 textarea:focus {
-  border-color: var(--color-text-green);
+  border-color: var(--color-text-main);
 }
 
 textarea {
   grid-column: 1 / -1;
   border: var(--border-sm) var(--color-text-grey);
-  padding: var(--padding-form-textarea);
+  padding: 16px;
   resize: none;
 }
 
@@ -332,5 +351,5 @@ form button {
   text-align: center;
   color: var(--color-text-grey);
   font-size: var(--font-size-xs);
-  padding: var(--padding-footer);
+  padding: 128px 0 64px;
 }
