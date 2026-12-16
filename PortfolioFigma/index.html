@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
 </head>
 <body>
   <header class="container header">
@@ -29,14 +30,23 @@
         <h1>Привет, я<br>Тимур Зироллов</h1>
         <p>Художник пикселей</p>
         <div class="hero-buttons">
-            <a href="#about" class="buttons-base button-primary">Тут типо резюме</a>
-            <a href="#about" class="buttons-base button-outline">Обо мне</a>
+          <button type="button" id="open-resume" class="buttons-base button-primary">Тут типо резюме</button>
+          <a href="#about" class="buttons-base button-outline">Обо мне</a>
         </div>
       </div>
       <div>
-        <img class="hero-image" src="img/avatar.jpg" alt="Точно не украденная фотка с спотика">
+        <img class="hero-image" src="img/avatar-levi.jpg" alt="Точно не украденная фотка с спотика">
       </div>
     </section>
+
+    <dialog id="resume-modal" class="resume-modal" aria-labelledby="resume-title">
+      <div class="resume-header">
+        <h2 id="resume-title">Резюме Тимура Зироллова</h2>
+        <button type="button" id="close-resume" class="resume-close" aria-label="Закрыть">&times;</button>
+      </div>
+    </dialog>
+
+    
     <section id="about" class="container about">
       <h2>Обо мне</h2>
       <p class="about-text">
@@ -60,21 +70,26 @@
         </div>
       </div>
     </section>
+
     <section id="service" class="container services">
       <h2>Чем я занимаюсь</h2>
       <div class="service">
         <article>
-          <h3>Рисованием<br>спрайтов</h3>
+          <i class="icon-grid-2x2 service-icon"></i>
+          <span class="service-text">Рисование<br>спрайтов</span>
         </article>
+
         <article>
-          <h3>Написанием<br>меты</h3>
+          <i class="icon-box service-icon"></i>
+          <span class="service-text">Продумывание<br>дизайна</span>
         </article>
+
         <article>
-          <h3>Созданием<br>геймдизайна</h3>
+          <i class="icon-file-json service-icon"></i>
+          <span class="service-text">Написание<br>меты</span>
         </article>
       </div>
     </section>
-
 
     <section class="container skills">
       <h2>Мои навыки</h2>

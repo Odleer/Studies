@@ -4,15 +4,6 @@
   padding: 0;
 }
 
-body {
-  background-color: var(--color-background);
-  color: var(--color-text-white);
-  font-family: var(--font-main);
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-regular);
-  line-height: var(--font-height-lg);
-}
-
 a {
   color: inherit;
   text-decoration: none;
@@ -22,8 +13,6 @@ a {
 .container {
   max-width: 1250px;
   margin: 0 auto;
-  padding-left: var(--spacing-lg);
-  padding-right: var(--spacing-lg);
 }
 
 section {
@@ -39,12 +28,17 @@ section h2 {
 
 /* Шапка */
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #171717CC;
+  backdrop-filter: blur(5px);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  padding-top: var(--spacing-md);
-  padding-bottom: var(--spacing-md);
+  padding-top: var(--spacing-xs);
+  padding-bottom: var(--spacing-xs);
 }
 
 .logo {
@@ -124,14 +118,56 @@ section h2 {
   border-color: var(--color-text-grey-light);
 }
 
+button.buttons-base {
+  border: none;
+  font-family: inherit;
+}
+
 .hero-image {
   display: block;
-  width: clamp(280px, 45vw, 580px);
+  width: 100%;
+  max-width: 580px;
   aspect-ratio: 1 / 1;
   flex-shrink: 0;
   object-fit: cover;
   border-radius: 50%;
   border: var(--hero-img-border);
+}
+
+/* Резюме */
+.resume-modal {
+  margin: auto;
+  width: min(640px, 92vw);
+  max-height: 85vh;
+  padding: var(--spacing-xl);
+  background-color: var(--color-background-light);
+  color: var(--color-text-white);
+  border: var(--border-sm) var(--color-text-grey);
+  border-radius: var(--radius-md);
+}
+
+.resume-modal::backdrop {
+  background: #171717CC;
+  backdrop-filter: blur(5px);
+}
+
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: var(--border-sm) var(--color-text-grey);
+}
+
+.resume-close {
+  background: none;
+  border: none;
+  color: var(--color-text-grey-light);
+  font-size: var(--font-size-sm2);
+  line-height: 1;
+  cursor: pointer;
 }
 
 /* Обо мне */
@@ -167,16 +203,23 @@ section h2 {
   background: radial-gradient(circle, var(--color-text-green) 6px, var(--color-background-light) 6px);
 }
 
-/* cthdbcs */
+/* Сервис */
 .services {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap
+  flex-wrap: wrap;
 }
 
 .service {
   display: flex;
   gap: var(--spacing-lg);
+}
+
+.service-text {
+  font-size: var(--font-size-sm2);
+  font-weight: var(--font-weight-semi-bold);
+  color: var(--color-text-grey);
+  line-height: var(--font-height-sm);
 }
 
 .service article {
@@ -195,6 +238,11 @@ section h2 {
   border-bottom-color: var(--color-text-green);
 }
 
+.service .service-icon {
+  font-size: 50px;
+  color: var(--color-text-green);
+}
+
 
 /* Навыки */
 .skills {
@@ -204,7 +252,7 @@ section h2 {
 
 .skill {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: var(--spacing-lg);
   background: var(--color-background-light);
   padding: var(--padding-skills);
@@ -233,7 +281,7 @@ section h2 {
   color: var(--color-text-green);
 }
 
-/* Связб */
+/* Связь */
 form {
   max-width: 750px;
   margin: 0 auto;
@@ -253,6 +301,7 @@ textarea {
   padding: var(--padding-form-input);
   outline: none;
   transition: var(--transition);
+  font-family: inherit;
 }
 
 input::placeholder,
@@ -285,43 +334,4 @@ form button {
   color: var(--color-text-grey);
   font-size: var(--font-size-xs);
   padding: var(--padding-footer);
-}
-
-
-/* Адаптация */
-@media (max-width: 1024px) {
-  .hero {
-    flex-direction: column-reverse; 
-    text-align: center;
-    align-items: center;
-  }
-
-  .hero-content {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .hero-buttons {
-    justify-content: center;
-  }
-
-  .hero-image {
-    margin: 0 auto;
-  }
-
-  .about-grid {
-    grid-template-columns: repeat(2, 1fr); 
-  }
-
-  .service {
-    min-width: min(100%, 350px);
-  }
-
-
-  .skill {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    padding: 32px 20px; 
-  }
 }
